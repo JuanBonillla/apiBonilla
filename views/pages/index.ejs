@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <%- include('../partials/head'); %>
+</head>
+
+<body>
+
+    <%- include('../partials/header'); %>
+
+    <!-- HERO -->
+    <section class="container py-5 text-center">
+        <h1 class="display-4 fw-bold">Bienvenido a Top Mascotas</h1>
+
+        <p class="lead">
+            Cuidamos a tu mejor amigo con amor, profesionalismo y dedicación.
+        </p>
+
+        <a href="#contacto" class="btn btn-primary btn-lg">
+            Contáctanos
+        </a>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="container py-5">
+
+        <h2 class="text-center mb-4">¿Quiénes somos?</h2>
+
+        <p class="text-center">
+            Somos una veterinaria comprometida con el bienestar de las mascotas.
+            Contamos con personal capacitado y ofrecemos servicios de calidad
+            para perros, gatos y otras mascotas.
+        </p>
+
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="container py-5">
+
+        <h2 class="text-center mb-5">Nuestros Servicios</h2>
+
+        <div class="row">
+
+            <div class="col-md-4">
+
+                <div class="card shadow">
+
+                    <div class="card-body text-center">
+
+                        <h4>Consulta General</h4>
+
+                        <p>
+                            Atención veterinaria para mantener saludable a tu mascota.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card shadow">
+
+                    <div class="card-body text-center">
+
+                        <h4>Vacunación</h4>
+
+                        <p>
+                            Aplicación de vacunas con los mejores estándares.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-4">
+
+                <div class="card shadow">
+
+                    <div class="card-body text-center">
+
+                        <h4>Peluquería</h4>
+
+                        <p>
+                            Baño, corte y cuidado estético para tu mascota.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section id="contacto" class="container py-5">
+
+        <h2 class="text-center mb-4">Contáctanos</h2>
+
+        <form action="/api/v1/contacto" method="POST">
+
+            <div class="mb-3">
+
+                <input
+                    type="text"
+                    class="form-control"
+                    name="nombre"
+                    placeholder="Nombre"
+                    required>
+
+            </div>
+
+            <div class="mb-3">
+
+                <input
+                    type="email"
+                    class="form-control"
+                    name="correo"
+                    placeholder="Correo"
+                    required>
+
+            </div>
+
+            <div class="mb-3">
+
+                <input
+                    type="text"
+                    class="form-control"
+                    name="asunto"
+                    placeholder="Asunto"
+                    required>
+
+            </div>
+
+            <div class="mb-3">
+
+                <textarea
+                    class="form-control"
+                    rows="5"
+                    name="mensaje"
+                    placeholder="Escribe tu mensaje"
+                    required></textarea>
+
+            </div>
+
+            <div class="text-center">
+
+                <button class="btn btn-success">
+                    Enviar Mensaje
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+    <%- include('../partials/footer'); %>
+
+</body>
+
+</html>
